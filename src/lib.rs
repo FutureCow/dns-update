@@ -37,7 +37,7 @@ use providers::{
     glesys::GlesysProvider, godaddy::GodaddyProvider, hetzner::HetznerProvider,
     hostingde::HostingDeProvider, infomaniak::InfomaniakProvider, ionos::IonosProvider,
     ipv64::Ipv64Provider, joker::JokerProvider, linode::LinodeProvider, luadns::LuaDnsProvider,
-    mythicbeasts::MythicBeastsProvider, namecheap::NamecheapProvider,
+    mijnhost::MijnHostProvider, mythicbeasts::MythicBeastsProvider, namecheap::NamecheapProvider,
     namedotcom::NameDotComProvider, namesilo::NameSiloProvider, netcup::NetcupProvider,
     netcup_rest::NetcupRestProvider, netlify::NetlifyProvider, nifcloud::NifcloudProvider,
     ns1::Ns1Provider, pdns::PdnsProvider, porkbun::PorkBunProvider, regfish::RegfishProvider,
@@ -307,6 +307,7 @@ pub enum DnsUpdater {
     Infoblox(InfobloxProvider),
     ZoneEu(ZoneEuProvider),
     Regfish(RegfishProvider),
+    MijnHost(MijnHostProvider),
 }
 
 pub trait IntoFqdn<'x> {
