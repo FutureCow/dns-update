@@ -45,6 +45,14 @@ use providers::{
     scaleway::ScalewayProvider, spaceship::SpaceshipProvider, tencentcloud::TencentCloudProvider,
     vercel::VercelProvider, vultr::VultrProvider, websupport::WebSupportProvider,
     wedos::WedosProvider,
+    ipv64::Ipv64Provider, joker::JokerProvider, linode::LinodeProvider, luadns::LuaDnsProvider,
+    mijnhost::MijnHostProvider, mythicbeasts::MythicBeastsProvider, namecheap::NamecheapProvider,
+    namedotcom::NameDotComProvider, namesilo::NameSiloProvider, netcup::NetcupProvider,
+    netcup_rest::NetcupRestProvider, netlify::NetlifyProvider, nifcloud::NifcloudProvider,
+    ns1::Ns1Provider, pdns::PdnsProvider, porkbun::PorkBunProvider, regfish::RegfishProvider,
+    rfc2136::Rfc2136Provider, route53::Route53Provider, scaleway::ScalewayProvider,
+    spaceship::SpaceshipProvider, tencentcloud::TencentCloudProvider, vercel::VercelProvider,
+    vultr::VultrProvider, websupport::WebSupportProvider,
 };
 
 use providers::{
@@ -310,6 +318,7 @@ pub enum DnsUpdater {
     Infoblox(InfobloxProvider),
     ZoneEu(ZoneEuProvider),
     Regfish(RegfishProvider),
+    MijnHost(MijnHostProvider),
 }
 
 pub trait IntoFqdn<'x> {
