@@ -359,7 +359,7 @@ If you need a current timestamp for HTTP signing, look at how Route53 does it
 This clone is `FutureCow/dns-update`, a fork that adds `src/providers/mijnhost.rs` for Stalwart.
 Server state and the Stalwart side of the port are in `c:\dev\stalwart-alpine\CLAUDE.md`.
 
-- Current branch: `mijnhost-0.6.0`, on upstream v0.6.0. The Stalwart fork pins commit `8d16422`.
+- Current branch: `mijnhost-0.6.5`, on upstream v0.6.5.
 - Each upstream version gets a new `mijnhost-<version>` branch with the mijn.host commits
   cherry-picked. Force-pushes are blocked, and never rewrite a branch a Stalwart lock file pins.
 - `mijnhost-provider` is a single squashed commit on an older base, kept for reference. An upstream

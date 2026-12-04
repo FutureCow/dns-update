@@ -1326,6 +1326,10 @@ impl DnsUpdater {
                     .await
             }
             DnsUpdater::Wedos(provider) => {
+                provider
+                    .set_rrset(name, record_type, ttl, records, origin)
+                    .await
+            }
             DnsUpdater::MijnHost(provider) => {
                 provider
                     .set_rrset(name, record_type, ttl, records, origin)
@@ -1747,6 +1751,10 @@ impl DnsUpdater {
                     .await
             }
             DnsUpdater::Wedos(provider) => {
+                provider
+                    .add_to_rrset(name, record_type, ttl, records, origin)
+                    .await
+            }
             DnsUpdater::MijnHost(provider) => {
                 provider
                     .add_to_rrset(name, record_type, ttl, records, origin)
@@ -2167,6 +2175,10 @@ impl DnsUpdater {
                     .await
             }
             DnsUpdater::Wedos(provider) => {
+                provider
+                    .remove_from_rrset(name, record_type, records, origin)
+                    .await
+            }
             DnsUpdater::MijnHost(provider) => {
                 provider
                     .remove_from_rrset(name, record_type, records, origin)
